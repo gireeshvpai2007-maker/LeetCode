@@ -86,6 +86,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0048-rotate-image](https://github.com/gireeshvpai2007-maker/LeetCode/tree/master/0048-rotate-image) |
 | [0067-add-binary](https://github.com/gireeshvpai2007-maker/LeetCode/tree/master/0067-add-binary) |
 | [0069-sqrtx](https://github.com/gireeshvpai2007-maker/LeetCode/tree/master/0069-sqrtx) |
+| [0096-unique-binary-search-trees](https://github.com/gireeshvpai2007-maker/LeetCode/tree/master/0096-unique-binary-search-trees) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/gireeshvpai2007-maker/LeetCode/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0189-rotate-array](https://github.com/gireeshvpai2007-maker/LeetCode/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/gireeshvpai2007-maker/LeetCode/tree/master/0202-happy-number) |
@@ -133,6 +134,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/gireeshvpai2007-maker/LeetCode/tree/master/0094-binary-tree-inorder-traversal) |
+| [0096-unique-binary-search-trees](https://github.com/gireeshvpai2007-maker/LeetCode/tree/master/0096-unique-binary-search-trees) |
 | [0098-validate-binary-search-tree](https://github.com/gireeshvpai2007-maker/LeetCode/tree/master/0098-validate-binary-search-tree) |
 | [0100-same-tree](https://github.com/gireeshvpai2007-maker/LeetCode/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/gireeshvpai2007-maker/LeetCode/tree/master/0101-symmetric-tree) |
@@ -192,6 +194,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/gireeshvpai2007-maker/LeetCode/tree/master/0094-binary-tree-inorder-traversal) |
+| [0096-unique-binary-search-trees](https://github.com/gireeshvpai2007-maker/LeetCode/tree/master/0096-unique-binary-search-trees) |
 | [0098-validate-binary-search-tree](https://github.com/gireeshvpai2007-maker/LeetCode/tree/master/0098-validate-binary-search-tree) |
 | [0100-same-tree](https://github.com/gireeshvpai2007-maker/LeetCode/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/gireeshvpai2007-maker/LeetCode/tree/master/0101-symmetric-tree) |
@@ -271,6 +274,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/gireeshvpai2007-maker/LeetCode/tree/master/0005-longest-palindromic-substring) |
+| [0096-unique-binary-search-trees](https://github.com/gireeshvpai2007-maker/LeetCode/tree/master/0096-unique-binary-search-trees) |
 ## Manacher
 |  |
 | ------- |
@@ -278,6 +282,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search Tree
 |  |
 | ------- |
+| [0096-unique-binary-search-trees](https://github.com/gireeshvpai2007-maker/LeetCode/tree/master/0096-unique-binary-search-trees) |
 | [0098-validate-binary-search-tree](https://github.com/gireeshvpai2007-maker/LeetCode/tree/master/0098-validate-binary-search-tree) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/gireeshvpai2007-maker/LeetCode/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0501-find-mode-in-binary-search-tree](https://github.com/gireeshvpai2007-maker/LeetCode/tree/master/0501-find-mode-in-binary-search-tree) |
